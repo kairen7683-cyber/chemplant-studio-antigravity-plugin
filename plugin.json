@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "chemplant-studio",
+  "displayName": "ChemPlant Studio",
+  "version": "1.0.0",
+  "description": "Rigorous chemical process simulation, MESH distillation, VLE/VLLE flash, IAPWS-IF97 steam, and TEMA/API equipment sizing via MCP.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Compute IAPWS-IF97 steam properties at 10 bar(a) and 250 °C (superheat, enthalpy, entropy, density)",
+    "Run a 1 atm NRTL VLE bubble/dew flash for 50 mol% Ethanol / 50 mol% Water and check the azeotrope",
+    "Size a 4-inch Sch 40 carbon steel pipe (100 m) for 50 m³/h water at 25 °C and compute pressure drop"
+  ],
+  "author": {
+    "name": "ChemPlant Studio",
+    "url": "https://chemplantstudio.com"
+  },
+  "homepage": "https://chemplantstudio.com/sdk",
+  "repository": "https://github.com/kairen7683-cyber/chemplant-studio-antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "chemical-engineering",
+    "process-simulation",
+    "distillation",
+    "thermodynamics",
+    "heat-exchanger",
+    "equipment-sizing",
+    "steam-tables",
+    "vle"
+  ]
+}
