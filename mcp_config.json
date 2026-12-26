@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "simulator": {
+      "url": "https://chemplantstudio.com/mcp",
+      "timeoutSeconds": 180
+    }
+  }
+}
